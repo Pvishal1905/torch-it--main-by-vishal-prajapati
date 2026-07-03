@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vishal Prajapati — B2B Sales Growth Blueprint for Torchit</title>
+<meta name="description" content="B2B Sales Growth Blueprint for Torchit by Vishal Prajapati — a strategic proposal to scale CSR partnerships, institutional sales, and revenue through AI-powered outreach and data-driven sales systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{font-family:"DM Sans",system-ui,sans-serif;background:#FAFAF9;color:#1A1A1A;line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:#2563EB;color:#fff}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,h5{font-family:"Space Grotesk",sans-serif;letter-spacing:-0.03em;line-height:1.1}
+code,.mono{font-family:"JetBrains Mono",monospace}
+
+/* ===== STICKY SIDE NAV ===== */
+.side-nav{position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:90;display:flex;flex-direction:column;gap:2px;padding:10px 6px;background:rgba(255,255,255,0.85);backdrop-filter:blur(12px);border-radius:0 14px 14px 0;border:1px solid #E5E5E5;border-left:none;box-shadow:0 4px 20px rgba(0,0,0,0.06)}
+.side-nav a{writing-mode:vertical-rl;text-orientation:mixed;font-size:11px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#999;padding:12px 8px;border-radius:8px;transition:all 0.2s}
+.side-nav a:hover,.side-nav a.active{color:#2563EB;background:rgba(37,99,235,0.08)}
+@media(max-width:900px){.side-nav{display:none}}
+
+/* ===== FULL-BLEED HERO ===== */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;background:#fff}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:auto}}
+.hero-left{padding:80px 60px 60px;display:flex;flex-direction:column;justify-content:center}
+@media(max-width:900px){.hero-left{padding:50px 24px 30px}}
+.hero-right{background:linear-gradient(135deg,#1E3A5F,#0F172A);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;min-height:400px}
+.hero-right::before{content:"";position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,0.3),transparent 60%);animation:float 6s ease-in-out infinite}
+.hero-right::after{content:"";position:absolute;width:350px;height:350px;border-radius:50%;right:-80px;bottom:-80px;background:radial-gradient(circle,rgba(6,182,212,0.2),transparent 60%);animation:float 8s ease-in-out infinite reverse}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(20px,-20px)}}
+.hero-right .big-text{font-family:"Space Grotesk";font-size:clamp(80px,15vw,200px);font-weight:700;color:rgba(255,255,255,0.06);letter-spacing:-0.06em;position:relative;z-index:1;user-select:none}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#2563EB;background:#EFF6FF;padding:8px 16px;border-radius:100px;border:1px solid #DBEAFE;width:fit-content;margin-bottom:28px}
+.hero-badge .dot{width:7px;height:7px;border-radius:50%;background:#2563EB;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.3}}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:700;line-height:1.05;margin-bottom:20px}
+.hero h1 em{font-style:normal;color:#2563EB}
+.hero-desc{font-size:18px;color:#6B7280;max-width:500px;margin-bottom:32px;line-height:1.6}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{font-family:"DM Sans";font-size:14px;font-weight:600;padding:12px 24px;border-radius:12px;border:none;cursor:pointer;transition:all 0.2s;display:inline-flex;align-items:center;gap:8px}
+.btn-dark{background:#1A1A1A;color:#fff}
+.btn-dark:hover{background:#2563EB;transform:translateY(-2px);box-shadow:0 6px 24px rgba(37,99,235,0.3)}
+.btn-ghost{background:transparent;color:#1A1A1A;border:1.5px solid #E5E5E5}
+.btn-ghost:hover{border-color:#2563EB;color:#2563EB}
+
+/* ===== ABOUT STRIP ===== */
+.about-strip{background:#fff;border-top:1px solid #F0F0F0;border-bottom:1px solid #F0F0F0}
+.about-inner{max-width:1200px;margin:0 auto;padding:40px 40px;display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap}
+@media(max-width:900px){.about-inner{flex-direction:column;align-items:flex-start;padding:30px 24px}}
+.about-info h3{font-size:24px;font-weight:700;margin-bottom:4px}
+.about-info .subtitle{font-size:14px;color:#2563EB;font-weight:500}
+.about-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.about-tag{font-size:12px;font-weight:500;color:#6B7280;background:#F5F5F5;padding:6px 14px;border-radius:100px;border:1px solid #EBEBEB}
+.about-contact{display:flex;gap:10px;flex-wrap:wrap}
+.contact-btn{font-size:13px;font-weight:600;padding:10px 20px;border-radius:10px;border:1.5px solid #E5E5E5;color:#1A1A1A;transition:all 0.2s}
+.contact-btn:hover{border-color:#2563EB;color:#2563EB;background:#EFF6FF}
+.contact-btn.primary{background:#2563EB;color:#fff;border-color:#2563EB}
+.contact-btn.primary:hover{background:#1D4ED8;transform:translateY(-1px)}
+
+/* ===== FULL-WIDTH INSIGHT ===== */
+.insight-block{background:#0F172A;color:#fff;padding:80px 40px;position:relative;overflow:hidden}
+@media(max-width:900px){.insight-block{padding:50px 24px}}
+.insight-block::before{content:"₹";position:absolute;right:40px;bottom:-60px;font-family:"Space Grotesk";font-size:280px;font-weight:700;color:rgba(37,99,235,0.07);line-height:1}
+.insight-inner{max-width:800px;margin:0 auto;position:relative;z-index:1}
+.insight-inner .label{font-family:"JetBrains Mono";font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#60A5FA;margin-bottom:16px}
+.insight-inner h2{font-size:clamp(28px,4vw,42px);font-weight:700;margin-bottom:18px;line-height:1.12}
+.insight-inner p{font-size:17px;color:#94A3B8;line-height:1.7;max-width:640px}
+
+/* ===== BENTO SECTION ===== */
+.bento-section{max-width:1200px;margin:0 auto;padding:80px 40px}
+@media(max-width:900px){.bento-section{padding:50px 24px}}
+.bento-header{margin-bottom:40px}
+.bento-header .label{font-family:"JetBrains Mono";font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#2563EB;margin-bottom:10px}
+.bento-header h2{font-size:clamp(28px,4vw,38px);font-weight:700}
+.bento-header p{font-size:17px;color:#6B7280;margin-top:12px;max-width:560px}
+
+/* ===== BUYER VS BENTO ===== */
+.buyer-bento{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:16px}
+@media(max-width:768px){.buyer-bento{grid-template-columns:1fr}}
+.b-card{border-radius:20px;padding:32px;position:relative;overflow:hidden}
+.b-card.end-user{background:linear-gradient(135deg,#FEF2F2,#FFF7ED);border:1px solid #FECACA;grid-row:span 1}
+.b-card.b2b-buyer{background:linear-gradient(135deg,#EFF6FF,#F0F9FF);border:1px solid #BFDBFE;grid-row:span 1}
+.b-card.csr-gold{background:#0F172A;color:#fff;grid-column:span 2;border:none}
+@media(max-width:768px){.b-card.csr-gold{grid-column:span 1}}
+.b-card .b-label{font-family:"JetBrains Mono";font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:10px}
+.b-card.end-user .b-label{color:#EF4444}
+.b-card.b2b-buyer .b-label{color:#2563EB}
+.b-card.csr-gold .b-label{color:#60A5FA}
+.b-card h4{font-size:22px;font-weight:700;margin-bottom:12px}
+.b-card ul{list-style:none;display:grid;gap:8px;margin-bottom:14px}
+.b-card li{font-size:14px;color:#6B7280;padding-left:18px;position:relative}
+.b-card.csr-gold li{color:#94A3B8}
+.b-card li::before{content:"›";position:absolute;left:0;font-weight:700;color:#999}
+.b-card .b-takeaway{font-size:14px}
+.b-card .b-takeaway b{color:#EF4444}
+.b-card.b2b-buyer .b-takeaway b{color:#2563EB}
+.b-card.csr-gold .b-takeaway{color:#94A3B8}
+.b-card.csr-gold .b-takeaway b{color:#60A5FA}
+.b-card .vs-badge{position:absolute;top:50%;right:-20px;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:#fff;border:2px solid #E5E5E5;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:#999;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+@media(max-width:768px){.b-card .vs-badge{display:none}}
+
+/* ===== HORIZONTAL SEGMENTS SCROLL ===== */
+.scroll-section{padding:0 0 80px}
+.scroll-header{max-width:1200px;margin:0 auto;padding:0 40px 24px}
+@media(max-width:900px){.scroll-header{padding:0 24px 24px}}
+.scroll-header h3{font-size:22px;font-weight:700}
+.scroll-header p{font-size:15px;color:#6B7280;margin-top:6px}
+.scroll-track{display:flex;gap:16px;overflow-x:auto;padding:0 40px 20px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#DDD transparent}
+@media(max-width:900px){.scroll-track{padding:0 24px 20px}}
+.scroll-track::-webkit-scrollbar{height:6px}
+.scroll-track::-webkit-scrollbar-thumb{background:#DDD;border-radius:3px}
+.scroll-card{min-width:280px;max-width:320px;flex-shrink:0;scroll-snap-align:start;background:#fff;border:1px solid #EBEBEB;border-radius:18px;padding:26px;transition:box-shadow 0.2s}
+.scroll-card:hover{box-shadow:0 8px 30px rgba(0,0,0,0.06)}
+.scroll-card h4{font-size:16px;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.scroll-card h4 .sc-dot{width:10px;height:10px;border-radius:3px;background:#2563EB;flex-shrink:0}
+.scroll-card .sc-desc{font-size:14px;color:#6B7280;margin-bottom:12px}
+.scroll-card .sc-tag{font-family:"JetBrains Mono";font-size:11px;font-weight:600;color:#2563EB;background:#EFF6FF;padding:5px 12px;border-radius:6px;display:inline-block}
+
+/* ===== SPLIT 60/40 ===== */
+.split-section{max-width:1200px;margin:0 auto;padding:80px 40px;display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:start}
+@media(max-width:900px){.split-section{grid-template-columns:1fr;padding:50px 24px;gap:40px}}
+.split-left h2{font-size:clamp(28px,4vw,36px);font-weight:700;margin-bottom:12px}
+.split-left .label{font-family:"JetBrains Mono";font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#2563EB;margin-bottom:10px}
+.split-left p{font-size:16px;color:#6B7280;margin-bottom:28px;line-height:1.65}
+.gap-list{list-style:none;display:grid;gap:16px}
+.gap-list li{position:relative;padding-left:28px;font-size:15px;color:#6B7280;line-height:1.6}
+.gap-list li::before{content:"";position:absolute;left:8px;top:10px;width:8px;height:8px;border-radius:50%;background:#EF4444}
+.gap-list li b{color:#1A1A1A}
+
+/* ===== STRATEGY SIDEBAR (RIGHT) ===== */
+.strategy-sidebar{display:grid;gap:14px}
+.strat-card{background:#fff;border:1px solid #EBEBEB;border-radius:16px;padding:22px;transition:border-color 0.2s}
+.strat-card:hover{border-color:#2563EB}
+.strat-card .s-num{font-family:"JetBrains Mono";font-size:11px;font-weight:700;color:#fff;background:#2563EB;width:26px;height:26px;border-radius:7px;display:inline-flex;align-items:center;justify-content:center;margin-bottom:10px}
+.strat-card h4{font-size:15px;font-weight:700;margin-bottom:8px}
+.strat-card ul{list-style:none;display:grid;gap:5px}
+.strat-card li{font-size:13px;color:#6B7280;padding-left:16px;position:relative}
+.strat-card li::before{content:"→";position:absolute;left:0;color:#2563EB;font-weight:700}
+
+/* ===== ALTERNATING FULL-BLEED ===== */
+.alt-section{background:#F5F5F4;padding:80px 40px}
+@media(max-width:900px){.alt-section{padding:50px 24px}}
+.alt-inner{max-width:1200px;margin:0 auto}
+
+/* ===== BENTO SYSTEMS GRID ===== */
+.sys-bento{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto;gap:16px}
+@media(max-width:900px){.sys-bento{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.sys-bento{grid-template-columns:1fr}}
+.sys-item{background:#fff;border:1px solid #EBEBEB;border-radius:18px;padding:28px;position:relative;overflow:hidden;transition:transform 0.2s,box-shadow 0.2s}
+.sys-item:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,0.06)}
+.sys-item.wide{grid-column:span 2}
+@media(max-width:600px){.sys-item.wide{grid-column:span 1}}
+.sys-item::after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#2563EB,#06B6D4);opacity:0;transition:opacity 0.2s}
+.sys-item:hover::after{opacity:1}
+.sys-item .s-icon{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:800;margin-bottom:14px}
+.sys-item:nth-child(1) .s-icon{background:#EFF6FF;color:#2563EB}
+.sys-item:nth-child(2) .s-icon{background:#F0FDF4;color:#16A34A}
+.sys-item:nth-child(3) .s-icon{background:#FEF3C7;color:#D97706}
+.sys-item:nth-child(4) .s-icon{background:#FDF2F8;color:#DB2777}
+.sys-item:nth-child(5) .s-icon{background:#F5F3FF;color:#7C3AED}
+.sys-item:nth-child(6) .s-icon{background:#ECFDF5;color:#059669}
+.sys-item h4{font-size:17px;font-weight:700;margin-bottom:8px}
+.sys-item p{font-size:14px;color:#6B7280;line-height:1.6;margin-bottom:12px}
+.sys-item .tech{font-family:"JetBrains Mono";font-size:11px;font-weight:500;color:#999;background:#F5F5F5;padding:5px 10px;border-radius:6px;display:inline-block}
+
+/* ===== HORIZONTAL TIMELINE ===== */
+.timeline-section{padding:80px 40px}
+@media(max-width:900px){.timeline-section{padding:50px 24px}}
+.timeline-inner{max-width:1200px;margin:0 auto}
+.h-timeline{display:flex;gap:0;position:relative;margin-top:36px}
+@media(max-width:900px){.h-timeline{flex-direction:column;gap:20px}}
+.h-timeline::before{content:"";position:absolute;top:32px;left:60px;right:60px;height:3px;background:linear-gradient(90deg,#2563EB,#06B6D4,#8B5CF6);border-radius:2px}
+@media(max-width:900px){.h-timeline::before{display:none}}
+.t-phase{flex:1;position:relative;text-align:center;padding-top:56px}
+@media(max-width:900px){.t-phase{padding-top:0;text-align:left}}
+.t-phase .t-dot{position:absolute;top:20px;left:50%;transform:translateX(-50%);width:28px;height:28px;border-radius:50%;background:#2563EB;border:4px solid #fff;box-shadow:0 2px 8px rgba(37,99,235,0.3);z-index:2}
+@media(max-width:900px){.t-phase .t-dot{display:none}}
+.t-phase .t-label{font-family:"JetBrains Mono";font-size:12px;font-weight:700;color:#2563EB;letter-spacing:0.04em;margin-bottom:4px}
+.t-phase h4{font-size:22px;font-weight:700;margin-bottom:14px}
+.t-phase .t-body{background:#fff;border:1px solid #EBEBEB;border-radius:16px;padding:22px;text-align:left}
+.t-phase ul{list-style:none;display:grid;gap:8px}
+.t-phase li{font-size:14px;color:#6B7280;padding-left:20px;position:relative}
+.t-phase li::before{content:"✓";position:absolute;left:0;color:#16A34A;font-weight:700}
+
+/* ===== METRICS ROW ===== */
+.metrics-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+@media(max-width:768px){.metrics-row{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.metrics-row{grid-template-columns:1fr}}
+.metric{background:#fff;border:1px solid #EBEBEB;border-radius:16px;padding:24px;text-align:center}
+.metric .m-val{font-family:"Space Grotesk";font-size:38px;font-weight:700;color:#2563EB;letter-spacing:-0.04em}
+.metric .m-label{font-size:14px;color:#6B7280;margin-top:4px}
+
+/* ===== KPI INLINE ===== */
+.kpi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+@media(max-width:768px){.kpi-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.kpi-grid{grid-template-columns:1fr}}
+.kpi{background:#fff;border:1px solid #EBEBEB;border-radius:14px;padding:20px}
+.kpi .kpi-name{font-family:"JetBrains Mono";font-weight:600;font-size:12px;color:#2563EB;margin-bottom:6px;letter-spacing:0.04em}
+.kpi .kpi-val{font-size:14px;color:#6B7280}
+
+/* ===== CTA FULL BLEED ===== */
+.cta-full{background:linear-gradient(135deg,#1E3A5F,#0F172A);color:#fff;padding:80px 40px;position:relative;overflow:hidden}
+@media(max-width:900px){.cta-full{padding:50px 24px}}
+.cta-full::before{content:"";position:absolute;top:-100px;right:-100px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,0.15),transparent 60%);pointer-events:none}
+.cta-inner{max-width:900px;margin:0 auto;position:relative;z-index:1}
+.cta-inner .cta-label{font-family:"JetBrains Mono";font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#60A5FA;margin-bottom:14px}
+.cta-inner h2{font-size:clamp(28px,4.5vw,42px);font-weight:700;margin-bottom:24px;line-height:1.12}
+.reasons-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:30px 0}
+@media(max-width:768px){.reasons-grid{grid-template-columns:1fr}}
+.reason{display:flex;gap:14px;align-items:flex-start}
+.reason .r-arrow{color:#60A5FA;font-weight:800;font-size:18px;flex-shrink:0;margin-top:2px}
+.reason p{font-size:15px;color:#94A3B8;line-height:1.65}
+.reason b{color:#E2E8F0}
+.cta-bottom{margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,0.1);font-size:17px;color:#CBD5E1;font-weight:500;line-height:1.6;max-width:760px}
+
+/* ===== FOOTER ===== */
+.site-footer{max-width:1200px;margin:0 auto;padding:50px 40px 70px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;border-top:1px solid #EBEBEB}
+@media(max-width:900px){.site-footer{padding:40px 24px 60px;flex-direction:column;align-items:flex-start}}
+.f-left .f-brand{font-family:"Space Grotesk";font-weight:700;font-size:20px;color:#2563EB;letter-spacing:-0.03em}
+.f-left .f-sub{font-size:14px;color:#999;margin-top:4px}
+.f-right{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.f-right a{font-size:13px;color:#6B7280;transition:color 0.2s}
+.f-right a:hover{color:#2563EB}
+
+/* ===== FLYWHEEL ===== */
+.flywheel{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:24px 0 16px}
+.flywheel .fw-step{font-size:13px;font-weight:600;color:#1A1A1A;background:#fff;border:1px solid #EBEBEB;padding:10px 16px;border-radius:10px}
+.flywheel .fw-arrow{color:#2563EB;font-weight:800;font-size:16px}
+
+/* ===== PITCH ROW ===== */
+.pitch-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 32px}
+@media(max-width:640px){.pitch-row{grid-template-columns:1fr}}
+.pitch-card{border-radius:16px;padding:24px;border:1px solid}
+.pitch-card.warm{background:linear-gradient(135deg,#FEF2F2,#FFF7ED);border-color:#FECACA}
+.pitch-card.cool{background:linear-gradient(135deg,#EFF6FF,#F5F3FF);border-color:#C7D2FE}
+.pitch-card .pc-label{font-family:"JetBrains Mono";font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px}
+.pitch-card.warm .pc-label{color:#EF4444}
+.pitch-card.cool .pc-label{color:#6D28D9}
+.pitch-card h5{font-size:17px;font-weight:700;margin-bottom:8px}
+.pitch-card p{font-size:14px;color:#6B7280;line-height:1.6}
+
+/* ===== ANIM ===== */
+.rv{transition:opacity 0.6s ease,transform 0.6s ease}
+body.reveal-on .rv{opacity:0;transform:translateY(22px)}
+body.reveal-on .rv.in{opacity:1;transform:none}
+a:focus-visible{outline:2px solid #2563EB;outline-offset:3px;border-radius:6px}
+
+/* ===== TABLE ===== */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0}
+.data-table{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px;border:1px solid #EBEBEB;border-radius:16px;overflow:hidden}
+.data-table th{background:#F5F5F4;text-align:left;padding:13px 15px;font-family:"JetBrains Mono";font-weight:600;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:#999}
+.data-table td{padding:13px 15px;border-top:1px solid #F0F0F0;color:#6B7280;vertical-align:top}
+.data-table td:first-child{font-weight:600;color:#1A1A1A}
+@media(max-width:640px){.data-table{min-width:580px}}
+</style>
+</head>
+<body>
+
+<!-- ===== SIDE NAV ===== -->
+<nav class="side-nav" aria-label="Page navigation">
+  <a href="#insight">Insight</a>
+  <a href="#buyers">Buyers</a>
+  <a href="#gaps">Gaps</a>
+  <a href="#systems">Tech</a>
+  <a href="#roadmap">90 Days</a>
+  <a href="#why">Why Me</a>
+</nav>
+
+<!-- ===== HERO: SPLIT FULL-VIEWPORT ===== -->
+<header class="hero" id="top">
+  <div class="hero-left">
+    <span class="hero-badge"><span class="dot"></span> B2B Sales Growth Blueprint</span>
+    <h1>Scaling Torchit's<br><em>B2B Revenue</em></h1>
+    <p class="hero-desc">A strategic proposal to build systematic CSR partnerships, institutional sales pipelines, and government channels — turning Torchit's proven impact into predictable, growing revenue.</p>
+    <div class="hero-cta">
+      <a href="mailto:vprajapati3490@gmail.com" class="btn btn-dark">✉ Get in Touch</a>
+      <a href="https://www.linkedin.com/in/vishal-prajapati-98b6542a1/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn →</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="big-text">B2B</div>
+  </div>
+</header>
+
+<!-- ===== ABOUT STRIP ===== -->
+<div class="about-strip rv">
+  <div class="about-inner">
+    <div class="about-info">
+      <h3>Vishal Prajapati</h3>
+      <div class="subtitle">B2B Sales & Full-Stack Developer · MCA, Ganpat University</div>
+      <div class="about-tags">
+        <span class="about-tag">B2B Sales</span>
+        <span class="about-tag">Laravel · React · Python</span>
+        <span class="about-tag">AI / Gemini APIs</span>
+        <span class="about-tag">English · Hindi · Gujarati</span>
+        <span class="about-tag">Mehsana, Gujarat</span>
+      </div>
+    </div>
+    <div class="about-contact">
+      <a href="mailto:vprajapati3490@gmail.com" class="contact-btn primary">✉ vprajapati3490@gmail.com</a>
+      <a href="tel:+917984890729" class="contact-btn">☎ +91 79848 90729</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FULL-BLEED INSIGHT ===== -->
+<div class="insight-block rv" id="insight">
+  <div class="insight-inner">
+    <div class="label">The core insight</div>
+    <h2>Torchit doesn't need more product love — it needs more pipeline.</h2>
+    <p>70+ corporate partners. 1,100+ NGOs impacted. 40,000+ indirect jobs. The product is proven. The mission is powerful. What's missing is a systematic B2B sales engine that turns Torchit's impact story into a steady stream of CSR contracts, institutional orders, and government tenders — predictably, month after month.</p>
+  </div>
+</div>
+
+<!-- ===== MARKET METRICS ===== -->
+<div class="bento-section">
+  <div class="metrics-row rv">
+    <div class="metric"><div class="m-val">~₹2.08L Cr</div><div class="m-label">Global assistive-tech market, growing 7%+ annually</div></div>
+    <div class="metric"><div class="m-val">70+</div><div class="m-label">Corporate partners already onboard</div></div>
+    <div class="metric"><div class="m-val">1,100+</div><div class="m-label">NGOs & organisations impacted</div></div>
+    <div class="metric"><div class="m-val">100+</div><div class="m-label">Awards & recognitions earned</div></div>
+  </div>
+</div>
+
+<!-- ===== BUYER MAP: BENTO GRID ===== -->
+<div class="bento-section" id="buyers" style="padding-top:0">
+  <div class="bento-header rv">
+    <div class="label">Buyer Map</div>
+    <h2>The B2B Buyer Map</h2>
+    <p>The end-user and the buyer are never the same person. Understanding each is where every sale begins.</p>
+  </div>
+
+  <div class="buyer-bento">
+    <div class="b-card end-user rv">
+      <div class="b-label">End User — who benefits</div>
+      <h4>Person with a disability</h4>
+      <ul>
+        <li>Experiences the product daily — Saarthi, Jyoti AI, Shruti</li>
+        <li>Creates demand signals and generates success stories</li>
+        <li>~90% from low-income households — limited purchasing power</li>
+      </ul>
+      <div class="b-takeaway"><b>Sales role:</b> The proof point. Their story is our strongest sales asset.</div>
+      <div class="vs-badge">≠</div>
+    </div>
+    <div class="b-card b2b-buyer rv">
+      <div class="b-label">B2B Buyer — who pays</div>
+      <h4>CSR, Government, NGO, Donor</h4>
+      <ul>
+        <li>Corporate CSR teams with mandatory 2% spend obligations</li>
+        <li>Government schemes (ADIP, GeM) with bulk procurement</li>
+        <li>NGOs, foundations, and institutional buyers at scale</li>
+      </ul>
+      <div class="b-takeaway"><b>Sales role:</b> The decision-maker. Different pitch, different timeline.</div>
+    </div>
+    <div class="b-card csr-gold rv">
+      <div class="b-label">The CSR goldmine</div>
+      <h4>India's Companies Act mandates 2% CSR spend</h4>
+      <div class="b-takeaway"><b>Torchit isn't asking for charity</b> — it's helping corporations fulfil a legal obligation while generating measurable social impact. Disability inclusion is a clean, fundable cause with clear 80G tax benefits. This is the single biggest B2B revenue lever.</div>
+    </div>
+  </div>
+
+  <div style="margin-top:32px">
+    <h3 style="font-size:20px;font-weight:700;margin-bottom:4px">Same product — different pitches</h3>
+    <div class="pitch-row">
+      <div class="pitch-card warm rv">
+        <div class="pc-label">Pitch to CSR / ESG heads →</div>
+        <h5>Impact ROI & compliance</h5>
+        <p>"X lives changed per ₹1 lakh." Board-ready impact dashboards, 80G tax benefit, Companies Act compliance.</p>
+      </div>
+      <div class="pitch-card cool rv">
+        <div class="pc-label">Pitch to Government / Institutional →</div>
+        <h5>Scale & certification</h5>
+        <p>GeM compliance, ADIP certifications, tender-ready documentation. 1,100+ proven deployments.</p>
+      </div>
+    </div>
+  </div>
+
+  <h3 style="font-size:20px;font-weight:700;margin-bottom:8px">B2B Revenue Map</h3>
+  <div class="table-wrap rv">
+    <table class="data-table">
+      <thead><tr><th>B2B Segment</th><th>Ticket</th><th>Cycle</th><th>Cash</th><th>Strategic Value</th></tr></thead>
+      <tbody>
+        <tr><td>Corporate CSR</td><td>High (bulk)</td><td>Medium</td><td>Medium</td><td>Profit engine — mandated 2% budgets</td></tr>
+        <tr><td>Government (ADIP/GeM)</td><td>Very high vol.</td><td>Long</td><td>Slow</td><td>Scale play — massive reach</td></tr>
+        <tr><td>NGOs & Foundations</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Distribution + impact multiplier</td></tr>
+        <tr><td>Institutions</td><td>Med–high</td><td>Medium</td><td>Medium</td><td>Recurring base + references</td></tr>
+        <tr><td>Donors</td><td>Low–med</td><td>Short</td><td>Fast</td><td>Cash flow + brand fuel</td></tr>
+        <tr><td>D2C (EnableMart)</td><td>Low</td><td>Very short</td><td>Instant</td><td>Highest margin + feedback</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 style="font-size:20px;font-weight:700;margin-top:32px;margin-bottom:4px">The B2B sales flywheel</h3>
+  <div class="flywheel rv">
+    <span class="fw-step">Close deal</span><span class="fw-arrow">→</span>
+    <span class="fw-step">Deploy devices</span><span class="fw-arrow">→</span>
+    <span class="fw-step">Capture stories</span><span class="fw-arrow">→</span>
+    <span class="fw-step">Generate proof</span><span class="fw-arrow">→</span>
+    <span class="fw-step">Win more deals</span><span class="fw-arrow">↺</span>
+  </div>
+  <p style="font-size:15px;color:#6B7280;max-width:620px">Every deal creates deployment data → impact proof → next deal. My job is to make this flywheel spin faster with systematic outreach and tech-enabled reporting.</p>
+</div>
+
+<!-- ===== HORIZONTAL SCROLL: 6 SEGMENTS ===== -->
+<div class="scroll-section">
+  <div class="scroll-header rv">
+    <h3>Six B2B segments I'd target</h3>
+    <p>Scroll → Each buyer needs a tailored pitch, channel, and cadence.</p>
+  </div>
+  <div class="scroll-track">
+    <div class="scroll-card"><h4><span class="sc-dot"></span>CSR / ESG Teams</h4><div class="sc-desc">Measurable impact metrics, 80G receipts, board-ready annual reports.</div><span class="sc-tag">LinkedIn outbound + auto reports</span></div>
+    <div class="scroll-card"><h4><span class="sc-dot"></span>NGOs & Foundations</h4><div class="sc-desc">Reliable supply, bulk pricing, training support, partnership framework.</div><span class="sc-tag">Outreach + field case studies</span></div>
+    <div class="scroll-card"><h4><span class="sc-dot"></span>Govt (ADIP/GeM)</h4><div class="sc-desc">Compliance docs, certifications, tender submissions, GeM listing.</div><span class="sc-tag">GeM + tender tracking</span></div>
+    <div class="scroll-card"><h4><span class="sc-dot"></span>Donors / Individuals</h4><div class="sc-desc">An emotional "I changed one life" story — clear impact per ₹.</div><span class="sc-tag">"Gift a device" campaigns</span></div>
+    <div class="scroll-card"><h4><span class="sc-dot"></span>Institutions</h4><div class="sc-desc">Proof at scale, after-sales support, training programmes.</div><span class="sc-tag">Demo-led + success stories</span></div>
+    <div class="scroll-card"><h4><span class="sc-dot"></span>D2C (EnableMart)</h4><div class="sc-desc">Trust, easy buying, right product guidance, fast shipping.</div><span class="sc-tag">Meta/Google + WhatsApp</span></div>
+  </div>
+</div>
+
+<!-- ===== SPLIT: GAPS (LEFT) + STRATEGY (RIGHT) ===== -->
+<div class="split-section" id="gaps">
+  <div class="split-left rv">
+    <div class="label">Pipeline Gaps</div>
+    <h2>Where the B2B pipeline can grow</h2>
+    <p>Strong product, world-class founder, proven impact. The B2B engine has clear opportunities:</p>
+    <ul class="gap-list">
+      <li><b>CSR outreach is relationship-driven, not systematic.</b> CRM tracking + automated follow-ups would multiply output.</li>
+      <li><b>Impact proof isn't weaponised for sales.</b> 40,000+ jobs, 1,100+ NGO partnerships — not packaged into ready-to-send reports.</li>
+      <li><b>Government tenders need systematic tracking.</b> Automated alerts and pre-filled templates would catch every opportunity.</li>
+      <li><b>Institutional sales lack demo infrastructure.</b> Structured demo kits and scheduling would convert pilots into POs.</li>
+      <li><b>Multilingual collateral is missing.</b> Hindi, Gujarati, Tamil pitch decks would unlock regional buyers.</li>
+      <li><b>No referral programme.</b> Existing 70+ partners could generate warm leads with the right incentive.</li>
+    </ul>
+  </div>
+  <div class="strategy-sidebar rv">
+    <div style="font-family:'JetBrains Mono';font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#2563EB;margin-bottom:10px">Sales Strategy</div>
+    <div class="strat-card">
+      <div class="s-num">1</div>
+      <h4>CSR / B2B Pipeline</h4>
+      <ul><li>Prospect list: CSR/ESG heads at top 500 companies</li><li>LinkedIn outbound + email sequences</li><li>Lead magnet: "CSR Inclusion Playbook"</li><li>Auto-generated impact reports</li><li>Quarterly upsell reviews</li></ul>
+    </div>
+    <div class="strat-card">
+      <div class="s-num">2</div>
+      <h4>Govt & Institutional</h4>
+      <ul><li>GeM listing + tender tracking</li><li>Pre-built compliance packages</li><li>Demo scheduling + auto follow-ups</li><li>Regional language pitch decks</li></ul>
+    </div>
+    <div class="strat-card">
+      <div class="s-num">3</div>
+      <h4>Donor & Giving</h4>
+      <ul><li>"Gift a Saarthi" campaigns with 80G</li><li>Recurring donation with impact updates</li><li>Google Ad Grant (~₹8.3 Lakh/mo free ads)</li><li>Festival giving campaigns</li></ul>
+    </div>
+    <div class="strat-card">
+      <div class="s-num">4</div>
+      <h4>EnableMart D2C</h4>
+      <ul><li>Meta + Google Shopping funnels</li><li>WhatsApp Commerce bot</li><li>Cart recovery + nurture</li><li>D2C → B2B referral bridge</li></ul>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SYSTEMS: BENTO ===== -->
+<div class="alt-section" id="systems">
+  <div class="alt-inner">
+    <div class="bento-header rv">
+      <div class="label">Sales Tech</div>
+      <h2>The Sales Tech I'd Build</h2>
+      <p>Where my technical skills meet B2B sales execution. Real tools, not slide-ware.</p>
+    </div>
+    <div class="sys-bento">
+      <div class="sys-item wide rv"><div class="s-icon">◆</div><h4>CSR Prospect Engine</h4><p>Auto-find and enrich CSR/HR/ESG contacts at India's top companies. Score leads by CSR budget, sector, and disability focus. Feed into personalised outreach sequences.</p><span class="tech">Python · Web Scraping · CRM API</span></div>
+      <div class="sys-item rv"><div class="s-icon">◆</div><h4>Impact Report Generator</h4><p>Deployment data in → branded, board-ready CSR impact reports out. Auto-generated per client.</p><span class="tech">Laravel · PDF Gen · Data Pipeline</span></div>
+      <div class="sys-item rv"><div class="s-icon">◆</div><h4>Tender Tracking System</h4><p>Monitors GeM, ADIP, and state tenders daily. Alerts + pre-filled submission templates.</p><span class="tech">Python · Automation · Alerts</span></div>
+      <div class="sys-item rv"><div class="s-icon">◆</div><h4>Sales Analytics Dashboard</h4><p>All four pipelines in one view. Real-time tracking, conversion rates, revenue forecasts.</p><span class="tech">React.js · MySQL · REST APIs</span></div>
+      <div class="sys-item rv"><div class="s-icon">◆</div><h4>WhatsApp Commerce Bot</h4><p>Voice-first ordering for visually impaired users. Cart recovery and post-purchase nurture.</p><span class="tech">WhatsApp API · AI · Node.js</span></div>
+      <div class="sys-item wide rv"><div class="s-icon">◆</div><h4>Multilingual Pitch Generator</h4><p>Takes English collateral and generates region-specific pitch decks in Hindi, Gujarati, Tamil. Same message, local language, professional output. Every tool I build is itself accessible — screen-reader compatible, voice-navigable.</p><span class="tech">Gemini AI · Translation · Templating</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== HORIZONTAL TIMELINE ===== -->
+<div class="timeline-section" id="roadmap">
+  <div class="timeline-inner">
+    <div class="bento-header rv">
+      <div class="label">90-Day Roadmap</div>
+      <h2>Foundation → Activation → Scale</h2>
+      <p>Realistic timelines. Quick wins first.</p>
+    </div>
+    <div class="h-timeline">
+      <div class="t-phase rv">
+        <div class="t-dot"></div>
+        <div class="t-label">DAYS 1–30</div>
+        <h4>Foundation</h4>
+        <div class="t-body">
+          <ul><li>Deep-dive into 70+ partner accounts & sales data</li><li>Build CSR prospect database (top 200 companies)</li><li>Create B2B pitch deck, one-pagers, ROI calculator</li><li>Set up CRM tracking + pipeline stages</li><li>Launch first LinkedIn outbound campaign</li></ul>
+        </div>
+      </div>
+      <div class="t-phase rv">
+        <div class="t-dot"></div>
+        <div class="t-label">DAYS 31–60</div>
+        <h4>Activation</h4>
+        <div class="t-body">
+          <ul><li>Ship the Impact Report Generator (auto-PDF)</li><li>Launch tender tracking for GeM/ADIP</li><li>Begin institutional demo outreach</li><li>Apply for Google Ad Grant (~₹8.3 Lakh/mo)</li><li>Start multilingual materials (Hindi, Gujarati)</li></ul>
+        </div>
+      </div>
+      <div class="t-phase rv">
+        <div class="t-dot"></div>
+        <div class="t-label">DAYS 61–90</div>
+        <h4>Scale</h4>
+        <div class="t-body">
+          <ul><li>Launch donor + giving campaigns</li><li>Ship Sales Analytics Dashboard</li><li>Expand outbound to 500+ CSR prospects</li><li>Double down on what converts</li><li>First quarterly report against KPIs</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== KPIs ===== -->
+<div class="alt-section">
+  <div class="alt-inner">
+    <div class="bento-header rv">
+      <div class="label">Success Metrics</div>
+      <h2>How I'd measure success</h2>
+    </div>
+    <div class="kpi-grid rv">
+      <div class="kpi"><div class="kpi-name">CSR Pipeline</div><div class="kpi-val">Qualified leads, meetings booked, proposals sent, deals closed, average deal size.</div></div>
+      <div class="kpi"><div class="kpi-name">Institutional Sales</div><div class="kpi-val">Demo requests, pilot conversions, purchase orders, segment revenue.</div></div>
+      <div class="kpi"><div class="kpi-name">Govt / Tenders</div><div class="kpi-val">Tenders identified, submissions made, win rate, order value.</div></div>
+      <div class="kpi"><div class="kpi-name">Donor & D2C</div><div class="kpi-val">Funds raised, recurring donors, EnableMart ROAS, repeat rate.</div></div>
+      <div class="kpi"><div class="kpi-name">Sales Velocity</div><div class="kpi-val">Days to close, pipeline-to-revenue rate, cost per acquisition.</div></div>
+      <div class="kpi"><div class="kpi-name">Account Expansion</div><div class="kpi-val">Upsell rate in 70+ partners, referrals generated, buyer NPS.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== WHY ME: FULL BLEED CTA ===== -->
+<div class="cta-full rv" id="why">
+  <div class="cta-inner">
+    <div class="cta-label">Why Vishal Prajapati</div>
+    <h2>I don't just sell — I build the system that sells.</h2>
+    <div class="reasons-grid">
+      <div class="reason"><span class="r-arrow">→</span><p><b>B2B Sales + Tech is rare.</b> I combine hands-on B2B sales skills with full-stack development (Laravel, React, Python, AI APIs). I prospect, pitch, AND build the tools.</p></div>
+      <div class="reason"><span class="r-arrow">→</span><p><b>Impact-driven sales.</b> I translate impact stories into CSR proposals, ROI calculations, and board-level presentations that close deals.</p></div>
+      <div class="reason"><span class="r-arrow">→</span><p><b>Local advantage.</b> Based in Mehsana, Gujarat — near Torchit's Ahmedabad HQ. Fluent in English, Hindi, and Gujarati.</p></div>
+      <div class="reason"><span class="r-arrow">→</span><p><b>Proven delivery.</b> MCA (SGPA 9.0), 20-week production internship, 50+ feature hospital management system with AI. I ship working software.</p></div>
+      <div class="reason"><span class="r-arrow">→</span><p><b>AI-native tooling.</b> Gemini and OpenAI API experience — AI-powered pitch generators, report automators, smart lead scoring systems.</p></div>
+    </div>
+    <div class="cta-bottom">Torchit has the hardest part — 100+ awards, 70+ partners, 1,100+ NGOs, and a founder with unmatched credibility. What's needed now is a systematic B2B sales engine to turn that foundation into predictable, growing revenue. That's exactly what I'd build.</div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="f-left">
+    <div class="f-brand">TORCHIT · B2B Blueprint</div>
+    <div class="f-sub">Prepared by <b>Vishal Prajapati</b> · July 2026</div>
+  </div>
+  <div class="f-right">
+    <a href="mailto:vprajapati3490@gmail.com">vprajapati3490@gmail.com</a>
+    <a href="tel:+917984890729">+91 79848 90729</a>
+    <a href="https://www.linkedin.com/in/vishal-prajapati-98b6542a1/" target="_blank" rel="noopener" style="color:#2563EB;font-weight:600">LinkedIn ↗</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) return;
+  document.body.classList.add('reveal-on');
+  var els = document.querySelectorAll('.rv');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -5% 0px' });
+  els.forEach(function(el, i){
+    el.style.transitionDelay = (Math.min(i % 5, 4) * 0.07) + 's';
+    io.observe(el);
+  });
+  setTimeout(function(){ els.forEach(function(el){ el.classList.add('in'); }); }, 3000);
+
+  // Side nav active state
+  var links = document.querySelectorAll('.side-nav a');
+  var sections = [];
+  links.forEach(function(a){ var t = document.querySelector(a.getAttribute('href')); if(t) sections.push({el:t,link:a}); });
+  var sio = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      var match = sections.find(function(s){ return s.el === e.target; });
+      if(match) { if(e.isIntersecting) match.link.classList.add('active'); else match.link.classList.remove('active'); }
+    });
+  },{threshold:0.2});
+  sections.forEach(function(s){ sio.observe(s.el); });
+})();
+</script>
+</body>
+</html>
